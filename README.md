@@ -1,6 +1,6 @@
 # Card Game
 
-A small command-line card game written in Python. A few friends (or imaginary ones) sit down, a deck gets shuffled, and over ten rounds we see who ends up on top.
+A small command-line card game written in Python That was quite difficult to write by hand.
 
 ## How it works
 
